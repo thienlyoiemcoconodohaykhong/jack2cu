@@ -52,9 +52,10 @@ export default function BookPage({ params }: { params: { id: string } }) {
 
         <div className="md:col-span-2">
           <h1 className="font-headline text-4xl md:text-5xl font-bold text-primary mb-2">{book.title}</h1>
-          <p className="text-xl text-muted-foreground font-medium mb-4">by {book.author}</p>
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-6">
-            <span>Published: {book.publicationYear}</span>
+          <div className="flex items-baseline gap-x-3 text-muted-foreground mb-4">
+            <p className="text-xl font-medium">by {book.author}</p>
+            <span className="text-lg">&middot;</span>
+            <p className="text-xl">{book.publicationYear}</p>
           </div>
 
           <p className="text-base md:text-lg text-foreground/90 mb-6">{book.description}</p>

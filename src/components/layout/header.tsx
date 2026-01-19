@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X } from "lucide-react";
+import { Menu } from "lucide-react";
 import { useState } from "react";
 
 import { categories, moreCategory } from "@/lib/data";
@@ -16,6 +16,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { ThemeToggle } from "../theme-toggle";
 
 const mainNav = [...categories];
 const moreNav = moreCategory;
@@ -91,10 +92,17 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-16 items-center justify-between">
-        <Logo />
-        {desktopNav}
-        {mobileNav}
+      <div className="container flex flex-col items-center gap-4 py-3">
+          <div className="relative w-full">
+              <div className="flex justify-center">
+                  <Logo />
+              </div>
+              <div className="absolute right-0 top-1/2 -translate-y-1/2 flex items-center gap-0">
+                  <ThemeToggle />
+                  {mobileNav}
+              </div>
+          </div>
+          {desktopNav}
       </div>
     </header>
   );
