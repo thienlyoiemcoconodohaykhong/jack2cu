@@ -48,7 +48,7 @@ export default function CategoryPage({ params }: { params: { slug: string } }) {
         </section>
       </div>
       <Separator className="my-12" />
-      <CategoryList />
+      <CategoryList activeCategorySlug={params.slug} />
     </>
   );
 }

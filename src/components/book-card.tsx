@@ -13,8 +13,8 @@ export function BookCard({ book, className }: BookCardProps) {
   const placeholder = getPlaceholderImage(book.coverImageId);
 
   return (
-    <Link href={`/book/${book.id}`} className="block group">
-      <Card className={cn("h-full flex flex-col overflow-hidden transition-all duration-300 ease-in-out hover:shadow-xl hover:-translate-y-1", className)}>
+    <Link href={`/book/${book.id}`} className="block group rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2">
+      <Card className={cn("h-full flex flex-col overflow-hidden transition-all duration-200 ease-in-out hover:shadow-xl hover:-translate-y-1 hover:scale-105 active:scale-100", className)}>
         <CardContent className="p-0">
           <div className="aspect-[3/4] relative">
             {placeholder && (
