@@ -1,6 +1,6 @@
 import type { LucideIcon } from 'lucide-react';
 import { 
-    Search, FlaskConical, Landmark, Library, Brain, BookMarked, Briefcase, Stethoscope,
+    Search, FlaskConical, Landmark, Brain, BookMarked, Briefcase, Stethoscope,
     UtensilsCrossed, Languages, Sprout, Headphones, Feather, Book, Smile, School, Church,
     Castle, PenSquare, Swords, Compass, Scale, Lightbulb, Ghost, PanelTop, Code, Wand2,
     DraftingCompass, Megaphone, BookOpen, Paintbrush, BookCopy, Heart, Wind
