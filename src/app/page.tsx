@@ -8,6 +8,15 @@ export default function Home() {
 
   return (
     <>
+      <section className="container mx-auto px-4 py-12 md:py-16 text-center">
+        <h1 className="text-3xl font-headline font-bold text-primary mb-4">
+          Welcome to DiscoverHub
+        </h1>
+        <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+          Reading books is a journey to expand knowledge and nurture thinking. Discover your next favorite book with us.
+        </p>
+      </section>
+
       <CategoryList />
 
       <Separator />

@@ -197,6 +197,10 @@ export const books: Book[] = [
   }
 ];
 
+export function getCategoryById(id: string): Category | undefined {
+  return categories.find(category => category.id === id);
+}
+
 export function getBookById(id: string): Book | undefined {
   return books.find(book => book.id === id);
 }
