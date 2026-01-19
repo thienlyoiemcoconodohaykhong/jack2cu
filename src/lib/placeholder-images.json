@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "book-1",
+      "description": "A book with a mysterious eye on the cover",
+      "imageUrl": "https://images.unsplash.com/photo-1574671992738-e1a462d1ec7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxteXN0ZXJ5JTIwYm9va3xlbnwwfHx8fDE3Njg3NDMzMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mystery book"
+    },
+    {
+      "id": "book-2",
+      "description": "A science book cover with atoms and planets",
+      "imageUrl": "https://images.unsplash.com/photo-1732304722020-be33345c00c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzY2llbmNlJTIwYm9va3xlbnwwfHx8fDE3Njg3OTA5ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "science book"
+    },
+    {
+      "id": "book-3",
+      "description": "A history book with an ancient map",
+      "imageUrl": "https://images.unsplash.com/photo-1472173148041-00294f0814a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoaXN0b3J5JTIwYm9va3xlbnwwfHx8fDE3Njg3NTAzNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "history book"
+    },
+    {
+      "id": "book-4",
+      "description": "An encyclopedia cover with various symbols",
+      "imageUrl": "https://images.unsplash.com/photo-1569997851406-472ce7b75c6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbmN5Y2xvcGVkaWElMjBjb3ZlcnxlbnwwfHx8fDE3Njg3OTA5ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "encyclopedia cover"
+    },
+    {
+      "id": "book-5",
+      "description": "A detective novel cover with a silhouette in the fog",
+      "imageUrl": "https://images.unsplash.com/photo-1742924937109-1eb087fcb8c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGV0ZWN0aXZlJTIwbm92ZWx8ZW58MHx8fHwxNzY4NzkwOTgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "detective novel"
+    },
+    {
+      "id": "book-6",
+      "description": "A book about the cosmos with stars and galaxies",
+      "imageUrl": "https://images.unsplash.com/photo-1692342593304-9fb0b1bed6e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhc3Ryb25vbXklMjBib29rfGVufDB8fHx8MTc2ODc5MDk4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "astronomy book"
+    },
+    {
+      "id": "book-7",
+      "description": "A social studies book with people from different cultures",
+      "imageUrl": "https://images.unsplash.com/photo-1621303124193-347c98a2ac73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjdWx0dXJlJTIwYm9va3xlbnwwfHx8fDE3Njg3OTA5ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "culture book"
+    },
+    {
+      "id": "book-8",
+      "description": "A reference book with a magnifying glass on the cover",
+      "imageUrl": "https://images.unsplash.com/photo-1572182089776-834efac90c18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZWZlcmVuY2UlMjBib29rfGVufDB8fHx8MTc2ODc5MDk4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "reference book"
+    },
+    {
+      "id": "book-9",
+      "description": "A thriller book with a dark and stormy setting",
+      "imageUrl": "https://images.unsplash.com/photo-1698954634383-eba274a1b1c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0aHJpbGxlciUyMGJvb2t8ZW58MHx8fHwxNzY4NzQzMzEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "thriller book"
+    },
+    {
+      "id": "book-10",
+      "description": "A biology book with illustrations of plants and animals",
+      "imageUrl": "https://images.unsplash.com/photo-1758783886019-067869eb397f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiaW9sb2d5JTIwYm9va3xlbnwwfHx8fDE3Njg3OTA5ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "biology book"
+    },
+    {
+      "id": "book-11",
+      "description": "A philosophy book with a bust of a Greek philosopher",
+      "imageUrl": "https://images.unsplash.com/photo-1704865327435-9c547380f0fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwaGlsb3NvcGh5JTIwYm9va3xlbnwwfHx8fDE3Njg3NTA0NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "philosophy book"
+    },
+    {
+      "id": "book-12",
+      "description": "A general knowledge book with a lightbulb on the cover",
+      "imageUrl": "https://images.unsplash.com/photo-1731320965878-cfdfb4498a96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxrbm93bGVkZ2UlMjBib29rfGVufDB8fHx8MTc2ODc0MjY4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "knowledge book"
+    }
+  ]
 }
