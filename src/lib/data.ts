@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react';
-import { BookSearch, FlaskConical, Scale, Library, MoreHorizontal } from 'lucide-react';
+import { Search, FlaskConical, Scale, Library, MoreHorizontal } from 'lucide-react';
 import { PlaceHolderImages, type ImagePlaceholder } from './placeholder-images';
 
 export interface Book {
@@ -22,7 +22,7 @@ export interface Category {
 }
 
 export const categories: Category[] = [
-  { id: '1', slug: 'trinh-tham', name: 'Trinh thám', icon: BookSearch },
+  { id: '1', slug: 'trinh-tham', name: 'Trinh thám', icon: Search },
   { id: '2', slug: 'khtn', name: 'KHTN', icon: FlaskConical },
   { id: '3', slug: 'khxh', name: 'KHXH', icon: Scale },
   { id: '4', slug: 'bach-khoa', name: 'Bách khoa', icon: Library },
